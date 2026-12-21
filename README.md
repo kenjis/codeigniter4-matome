@@ -186,6 +186,7 @@
 - [kenjis/ci4-app-template: CodeIgniter4 application template](https://github.com/kenjis/ci4-app-template)
 - [lonnieezell/Bonfire2: CodeIgniter 4-based application skeleton](https://github.com/lonnieezell/Bonfire2)
   - [CodeIgniter4 Bonfire2を試す](http://blog.a-way-out.net/blog/2022/12/08/codeigniter4-bonfire2/)
+- [ReMynd](https://remyndai.com) - MacとAIエージェントにローカル写真記憶を提供するmacOSデスクトップアプリ。アクティブウィンドウを記録し、Mac上でローカル音声文字起こしを実行。デフォルトでお使いのコンピュータに保存されます。
 
 ## アップグレード
 - [tattersoftware/codeigniter4-patches: Automated project updates for CodeIgniter 4](https://github.com/tattersoftware/codeigniter4-patches)
